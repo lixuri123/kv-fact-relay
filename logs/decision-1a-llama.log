@@ -1,0 +1,32 @@
+Meta-Llama-3.1-8B-Instruct token IDs [14331, 9173] layout counts {(56, 17, 19, 256, 26): 25, (58, 14, 19, 256, 26): 25}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 92.31it/s]
+NVIDIA A100 80GB PCIe loaded
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-03
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-07
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-11
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-15
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-19
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through hotel-23
+KV check: P and rebuilt B identical within blocks, changed B across labels 4 / 4
+finished through hotel-24
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-03
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-07
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-11
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-15
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-19
+KV check: P and rebuilt B identical within blocks, changed B across labels 16 / 16
+finished through order-23
+KV check: P and rebuilt B identical within blocks, changed B across labels 4 / 4
+finished through order-24
+peak GB 23.362960384

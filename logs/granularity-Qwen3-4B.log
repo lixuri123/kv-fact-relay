@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 75.15it/s]
+Qwen3-4B candidate IDs ([14004, 8996], 151645) pairs 320 shapes 8
+32 / 320
+96 / 320
+128 / 320
+160 / 320
+192 / 320
+256 / 320
+288 / 320
+320 / 320
+peak GB 10.813508096

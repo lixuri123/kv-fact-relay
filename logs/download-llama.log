@@ -1,0 +1,14 @@
+direct HTTPS, proxies disabled for download only
+verified config.json 855
+verified LICENSE 7627
+verified special_tokens_map.json 296
+verified model.safetensors.index.json 23950
+verified generation_config.json 184
+verified USE_POLICY.md 4691
+verified tokenizer_config.json 55351
+verified model-00004-of-00004.safetensors 1168138808
+verified tokenizer.json 9085657
+verifiedverified  model-00001-of-00004.safetensorsmodel-00002-of-00004.safetensors  49766986724999802720
+
+verified model-00003-of-00004.safetensors 4915916176
+verified all files, parent proxy settings unchanged
