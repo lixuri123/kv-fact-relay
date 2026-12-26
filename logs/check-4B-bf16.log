@@ -1,0 +1,16 @@
+Namespace(model='Qwen3-4B', batch=12, length=512, resume=False) NVIDIA A100 80GB PCIe 0 done
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.58s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.63s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.79s/it]
+loaded
+physical reference full max token logp deltas [0.0, 0.24577951431274414]
+Traceback (most recent call last):
+  File "/data_sdd/lekang/training/kv-fact-relay/src/run.py", line 148, in <module>
+    main()
+  File "/home/sjx/miniconda3/envs/arena-env/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/data_sdd/lekang/training/kv-fact-relay/src/run.py", line 131, in main
+    check_physical(reps[2],batch(reps[:3])[2])
+  File "/data_sdd/lekang/training/kv-fact-relay/src/run.py", line 100, in check_physical
+    assert diff<1.0,(arm,branch,diff)
+           ^^^^^^^^
+AssertionError: ('delete', 'val', 1.0092010498046875)

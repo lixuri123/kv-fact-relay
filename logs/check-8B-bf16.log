@@ -1,0 +1,50 @@
+Namespace(model='Qwen3-8B', batch=12, length=512, resume=False) NVIDIA A100 80GB PCIe 0 done
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:10,  2.67s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.23s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:05<00:03,  1.81s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:06<00:01,  1.31s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.29s/it]
+loaded
+physical reference full max token logp deltas [0.0, 0.25]
+physical reference delete max token logp deltas [0.24696826934814453, 0.24924182891845703]
+physical reference recompute max token logp deltas [0.24909496307373047, 0.3437004089355469]
+physical reference random max token logp deltas [0.0, 0.1838359832763672]
+physical reference value max token logp deltas [0.25, 0.8867578506469727]
+12 / 500 elapsed 0.96 peak GB 18.63
+24 / 500 elapsed 1.93 peak GB 18.63
+36 / 500 elapsed 2.89 peak GB 18.63
+48 / 500 elapsed 3.86 peak GB 18.63
+60 / 500 elapsed 4.82 peak GB 18.63
+72 / 500 elapsed 5.79 peak GB 18.63
+84 / 500 elapsed 6.75 peak GB 18.63
+96 / 500 elapsed 7.72 peak GB 18.63
+108 / 500 elapsed 8.69 peak GB 18.63
+120 / 500 elapsed 9.65 peak GB 18.63
+132 / 500 elapsed 10.62 peak GB 18.63
+144 / 500 elapsed 11.59 peak GB 18.63
+156 / 500 elapsed 12.56 peak GB 18.63
+168 / 500 elapsed 13.53 peak GB 18.63
+180 / 500 elapsed 14.5 peak GB 18.63
+192 / 500 elapsed 15.47 peak GB 18.63
+204 / 500 elapsed 16.44 peak GB 18.63
+216 / 500 elapsed 17.41 peak GB 18.63
+228 / 500 elapsed 18.38 peak GB 18.63
+240 / 500 elapsed 19.36 peak GB 18.63
+252 / 500 elapsed 20.33 peak GB 18.63
+264 / 500 elapsed 21.3 peak GB 18.63
+276 / 500 elapsed 22.28 peak GB 18.63
+288 / 500 elapsed 23.25 peak GB 18.63
+300 / 500 elapsed 24.22 peak GB 18.63
+312 / 500 elapsed 25.2 peak GB 18.63
+324 / 500 elapsed 26.17 peak GB 18.63
+336 / 500 elapsed 27.15 peak GB 18.63
+348 / 500 elapsed 28.12 peak GB 18.63
+360 / 500 elapsed 29.1 peak GB 18.63
+372 / 500 elapsed 30.07 peak GB 18.63
+384 / 500 elapsed 31.05 peak GB 18.63
+396 / 500 elapsed 32.03 peak GB 18.63
+408 / 500 elapsed 33.0 peak GB 18.63
+420 / 500 elapsed 33.98 peak GB 18.63
+432 / 500 elapsed 34.96 peak GB 18.63
+444 / 500 elapsed 35.94 peak GB 18.63
+456 / 500 elapsed 36.92 peak GB 18.63
+468 / 500 elapsed 37.9 peak GB 18.63
+480 / 500 elapsed 38.88 peak GB 18.63
+492 / 500 elapsed 39.86 peak GB 18.63
+500 / 500 elapsed 40.53 peak GB 18.63

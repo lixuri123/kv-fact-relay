@@ -1,0 +1,41 @@
+Namespace(model='Qwen3-8B', batch=16, length=512, resume=False) NVIDIA A100 80GB PCIe 0 done
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 78.58it/s]
+loaded
+physical reference full max token logp deltas [0.0, 8.869171142578125e-05]
+physical reference delete max token logp deltas [6.580352783203125e-05, 4.57763671875e-05]
+physical reference recompute max token logp deltas [6.103515625e-05, 0.00017547607421875]
+physical reference random max token logp deltas [0.0, 5.984306335449219e-05]
+physical reference value max token logp deltas [6.103515625e-05, 0.00011682510375976562]
+validated. main scoring physically slices K/V in BF16
+16 / 500 elapsed 2.81 peak GB 23.36
+32 / 500 elapsed 5.47 peak GB 23.36
+48 / 500 elapsed 8.15 peak GB 23.36
+64 / 500 elapsed 10.82 peak GB 23.36
+80 / 500 elapsed 13.51 peak GB 23.36
+96 / 500 elapsed 16.19 peak GB 23.36
+112 / 500 elapsed 18.89 peak GB 23.36
+128 / 500 elapsed 21.69 peak GB 23.36
+144 / 500 elapsed 24.76 peak GB 23.36
+160 / 500 elapsed 28.44 peak GB 23.36
+176 / 500 elapsed 32.67 peak GB 23.36
+192 / 500 elapsed 37.64 peak GB 23.36
+208 / 500 elapsed 42.83 peak GB 23.36
+224 / 500 elapsed 47.2 peak GB 23.36
+240 / 500 elapsed 53.61 peak GB 23.36
+250 / 500 elapsed 57.7 peak GB 23.36
+266 / 500 elapsed 64.12 peak GB 23.36
+282 / 500 elapsed 70.55 peak GB 23.36
+298 / 500 elapsed 76.53 peak GB 23.36
+314 / 500 elapsed 82.24 peak GB 23.36
+330 / 500 elapsed 87.96 peak GB 23.36
+346 / 500 elapsed 93.69 peak GB 23.36
+362 / 500 elapsed 99.41 peak GB 23.36
+378 / 500 elapsed 105.17 peak GB 23.36
+394 / 500 elapsed 111.32 peak GB 23.36
+410 / 500 elapsed 117.54 peak GB 23.36
+426 / 500 elapsed 123.74 peak GB 23.36
+442 / 500 elapsed 131.0 peak GB 23.36
+458 / 500 elapsed 138.75 peak GB 23.36
+474 / 500 elapsed 146.06 peak GB 23.36
+490 / 500 elapsed 153.19 peak GB 23.36
+500 / 500 elapsed 157.6 peak GB 23.36
